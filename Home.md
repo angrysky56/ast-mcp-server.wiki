@@ -13,7 +13,7 @@ The **ast-mcp-server** repo is already a solid proof-of-concept: it wraps Tree-s
 * `build_parsers.py` makes local C parsers, avoiding binary wheels and keeping install friction low. 
 
 ### Early—but extensible—ASG builder  
-* Edges for *definitions* and *references* emulate the **data-flow heads** that boosted GraphCodeBERT accuracy. citeturn6search2  
+* Edges for *definitions* and *references* emulate the **data-flow heads** that boosted GraphCodeBERT accuracy.   
 * The separation of `parse_code_to_ast` → `create_asg_from_ast` mirrors the **Semantic Code Graph** literature, making it easy to switch to richer schemas later. 
 
 ### LLM integration friendly  
