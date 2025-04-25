@@ -37,13 +37,17 @@ The **ast-mcp-server** repo is already a solid proof-of-concept: it wraps Tree-s
 ## Road-map ideas
 
 1. **Graph storage back-end**  
-   Persist ASGs in Neo4j or DuckDB and expose a Cypher-query tool so LLMs can answer “Which functions mutate global state?” on large codebases. citeturn6search4  
+   Persist ASGs in Neo4j or DuckDB and expose a Cypher-query tool so LLMs can answer “Which functions mutate global state?” on large codebases. 
+
 2. **LLM-guided repair**  
-   Pipe ASG slices into a fine-tuned GraphCodeBERT or Mistral-7B-Code to generate safe patches automatically; send the diff back through MCP. citeturn6search2  
+   Pipe ASG slices into a fine-tuned GraphCodeBERT or Mistral-7B-Code to generate safe patches automatically; send the diff back through MCP. 
+
 3. **Language-Server (LSP) bridge**  
-   Create an LSP that proxies to your MCP server; devs would get semantic diagnostics in VS Code while the same graphs feed the chat agent. citeturn6search11  
+   Create an LSP that proxies to your MCP server; devs would get semantic diagnostics in VS Code while the same graphs feed the chat agent.
+ 
 4. **Streaming mode**  
    Upgrade FastMCP handlers to support server-sent events so the client sees partial ASTs/ASGs as soon as they’re ready—useful for real-time copilots.  
+
 5. **Benchmark harness**  
    Integrate the *CodeQL Benchmark* suite or Defects4J to track “bugs fixed per minute” as you evolve the ASG heuristics.  
 
